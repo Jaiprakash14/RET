@@ -1,0 +1,6 @@
+{
+  "name": "GTM Foundry",
+  "description": "Unified go-to-market strategy platform and agency website built for B2B SaaS, AI, DevTools, and cybersecurity startups to design signal-led revenue systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
